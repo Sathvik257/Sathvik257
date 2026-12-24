@@ -46,11 +46,11 @@ Project links and available demos.
 | :--- | :--- |
 | Crop Disease Detection | [Code](https://github.com/Sathvik257/Crop-disease-detection) · [Demo](https://website-update-n8tv.bolt.host/) |
 | Daily Tracker | [Code](https://github.com/Sathvik257/DAILY-TRACKER) · [Demo](https://daily-tracker-navy.vercel.app/) |
-| Drug Label Explorer | [Code](https://github.com/Sathvik257/DRUG-INDUCED-AUTOIMMUNE-DETECTION) |
+| Drug Label Explorer | [Code](https://github.com/Sathvik257/DRUG-INDUCED-AUTOIMMUNE-DETECTION) · [Demo](https://drug-induced-autoimmune-detection.vercel.app) |
 | LatentForce | [Code](https://github.com/Sathvik257/LatentForce) · [Demo](https://latent-force.vercel.app) |
 | Mini CRM | [Code](https://github.com/Sathvik257/Mini-CRM) · [Demo](https://mini-crm-weld-seven.vercel.app/) |
 | Smart Home | [Code](https://github.com/Sathvik257/Smart-Home) · [Demo](https://smart-home-green.vercel.app) |
-| Resume Builder | [Code](https://github.com/Sathvik257/Smart-Resume-Builder-with-AI-Suggestions) |
+| Resume Builder | [Code](https://github.com/Sathvik257/Smart-Resume-Builder-with-AI-Suggestions) · [Demo](https://smart-resume-builder-with-ai-sugges-nu.vercel.app) |
 
 </details>
 
