@@ -40,17 +40,17 @@ I'm a **B.Tech Computer Science student at SRM University–AP (2023–2027)**, 
 <details>
 <summary><b>More projects with demos</b></summary>
 
-Demo links listed in each repository's About section.
+Project links and available demos.
 
 | Project | Explore |
 | :--- | :--- |
 | Crop Disease Detection | [Code](https://github.com/Sathvik257/Crop-disease-detection) · [Demo](https://website-update-n8tv.bolt.host/) |
 | Daily Tracker | [Code](https://github.com/Sathvik257/DAILY-TRACKER) · [Demo](https://daily-tracker-navy.vercel.app/) |
-| Drug-Induced Autoimmune Detection | [Code](https://github.com/Sathvik257/DRUG-INDUCED-AUTOIMMUNE-DETECTION) · [Demo](https://drug-induced-autoimmune-detection.vercel.app) — unavailable (404, checked 19 Nov 2026) |
+| Drug Label Explorer | [Code](https://github.com/Sathvik257/DRUG-INDUCED-AUTOIMMUNE-DETECTION) |
 | LatentForce | [Code](https://github.com/Sathvik257/LatentForce) · [Demo](https://latent-force.vercel.app) |
 | Mini CRM | [Code](https://github.com/Sathvik257/Mini-CRM) · [Demo](https://mini-crm-weld-seven.vercel.app/) |
 | Smart Home | [Code](https://github.com/Sathvik257/Smart-Home) · [Demo](https://smart-home-green.vercel.app) |
-| Smart Resume Builder with AI Suggestions | [Code](https://github.com/Sathvik257/Smart-Resume-Builder-with-AI-Suggestions) · [Demo](https://smart-resume-builder-with-ai-sugges-nu.vercel.app) — unavailable (404, checked 19 Nov 2026) |
+| Resume Builder | [Code](https://github.com/Sathvik257/Smart-Resume-Builder-with-AI-Suggestions) |
 
 </details>
 
